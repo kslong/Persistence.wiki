@@ -1,10 +1,21 @@
 The main routines are
 
-*per_list.py
-*run_persist.py
-*subtract_sum.py
+* per_list.py
+* run_persist.py
+* subtract_sum.py
 
-All are intended to be run from the command line
+All are intended to be run from the command line.  There are various other routines for special purposes. 
+
+(One of the more useful of these, is write_docs.py, which will create html help files in Python like format,
+to use it, create a directory, e.g. docs, and run
+
+write_docs.py ../persistence 
+
+it will create various html help files for each of the Python scripts in the Persistence directory, and an html file
+
+doc_persistence.html
+
+with links to them all.)
 
 ## per_list
 
