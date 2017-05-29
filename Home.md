@@ -7,3 +7,5 @@ This project contains the S/W needed to estimate persistence in the WFC3/IR dete
 * [Retrieving Data](RetrievingData)
 * [Running the S/W](RunningSW)
 * [Output Products](OutputProducts)
+
+Note:  The master branch for this S/W is the version of the S/W that is being used now for producing the products in MAST.  The dev branch however is the one that those who are interested in the latest features, and/or modifying the S/W should begin with.
