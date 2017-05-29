@@ -55,9 +55,9 @@ If none of these commands turn up errors, your environment for python is probabl
 
 # The working setup
 
-If one wishes to calculate persistence pipeline for an IR dataset, one needs access to that dataset and all of the IR datasets that were taken for some period of time prior to the dataset.  
+If one wishes to calculate persistence pipeline for an IR dataset, one needs access to that dataset and all of the IR datasets that were taken for some period of time prior to the dataset.  See [Retrieving Data](RetrievingData)
 
-# I need a way to do this
+
 
 # Basic operation
 
