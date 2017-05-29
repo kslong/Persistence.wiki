@@ -56,6 +56,4 @@ This will put the first file in frame 1 and the second 1 in frame 2
 
 Also inspect 
 
-Also inspect 
-
 Persist/ia21h2e9q_persist.html
