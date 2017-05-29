@@ -5,3 +5,5 @@ This project contains the S/W needed to estimate persistence in the WFC3/IR dete
 * [Installation](Installation) 
 * [Regression Test](Regression)
 * [Retrieving Data](RetrievingData)
+* [Running the S/W](RunningSW)
+* [Output Products](OutputProducts)
